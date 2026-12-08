@@ -1,4 +1,4 @@
-﻿# ArrowPlanetVR
+﻿# space-archer-vr
 
 VR-first Unity arcade prototype: fire arrows at a spinning/orbiting Earth. Steep entries burn up in the atmosphere; shallow shots can be captured by gravity and land on a target.
 
