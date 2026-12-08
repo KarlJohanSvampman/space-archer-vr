@@ -1,0 +1,18 @@
+{
+  "nations": [
+    { "Name": "Vatican City", "IsoCode": "VA", "AreaKm2": 0.49, "MinLat": 41.9000, "MaxLat": 41.9075, "MinLon": 12.4457, "MaxLon": 12.4583 },
+    { "Name": "Monaco", "IsoCode": "MC", "AreaKm2": 2.02, "MinLat": 43.7247, "MaxLat": 43.7519, "MinLon": 7.4090, "MaxLon": 7.4399 },
+    { "Name": "San Marino", "IsoCode": "SM", "AreaKm2": 61, "MinLat": 43.8937, "MaxLat": 43.9924, "MinLon": 12.4035, "MaxLon": 12.5167 },
+    { "Name": "Liechtenstein", "IsoCode": "LI", "AreaKm2": 160, "MinLat": 47.0484, "MaxLat": 47.2706, "MinLon": 9.4716, "MaxLon": 9.6357 },
+    { "Name": "Luxembourg", "IsoCode": "LU", "AreaKm2": 2586, "MinLat": 49.4478, "MaxLat": 50.1828, "MinLon": 5.7357, "MaxLon": 6.5308 },
+    { "Name": "Lebanon", "IsoCode": "LB", "AreaKm2": 10452, "MinLat": 33.0550, "MaxLat": 34.6921, "MinLon": 35.1037, "MaxLon": 36.6237 },
+    { "Name": "Netherlands", "IsoCode": "NL", "AreaKm2": 41543, "MinLat": 50.7504, "MaxLat": 53.7253, "MinLon": 3.3584, "MaxLon": 7.2275 },
+    { "Name": "Portugal", "IsoCode": "PT", "AreaKm2": 92212, "MinLat": 36.9602, "MaxLat": 42.1543, "MinLon": -9.5005, "MaxLon": -6.1892 },
+    { "Name": "New Zealand", "IsoCode": "NZ", "AreaKm2": 268021, "MinLat": -47.2890, "MaxLat": -34.3926, "MinLon": 166.4261, "MaxLon": 178.5772 },
+    { "Name": "Japan", "IsoCode": "JP", "AreaKm2": 377975, "MinLat": 24.3966, "MaxLat": 45.5515, "MinLon": 122.9346, "MaxLon": 153.9867 },
+    { "Name": "Spain", "IsoCode": "ES", "AreaKm2": 505990, "MinLat": 36.0001, "MaxLat": 43.7913, "MinLon": -9.3929, "MaxLon": 3.3271 },
+    { "Name": "Mexico", "IsoCode": "MX", "AreaKm2": 1964375, "MinLat": 14.5388, "MaxLat": 32.7187, "MinLon": -118.3644, "MaxLon": -86.7106 },
+    { "Name": "Australia", "IsoCode": "AU", "AreaKm2": 7692024, "MinLat": -43.6346, "MaxLat": -10.6682, "MinLon": 113.3382, "MaxLon": 153.5695 },
+    { "Name": "Brazil", "IsoCode": "BR", "AreaKm2": 8515767, "MinLat": -33.7506, "MaxLat": 5.2718, "MinLon": -73.9828, "MaxLon": -34.7930 }
+  ]
+}
